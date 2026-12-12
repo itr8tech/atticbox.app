@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AtticBox · A family archive, kept close</title>
-<meta name="description" content="AtticBox turns digitized home movies and scanned photos into a family archive: moments inside every tape, searchable dialogue, faces, family trees and places. On your Mac, $60 once at the introductory price.">
+<title>AtticBox · From the attic to the whole family</title>
+<meta name="description" content="AtticBox turns digitized home movies and scanned photos into a family archive. AtticBox Library on the Librarian’s Mac, AtticBox Editor for family who help, and AtticBox Viewer for everyone, without filling up their phones.">
 <link rel="canonical" href="https://atticbox.app/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://atticbox.app/">
-<meta property="og:title" content="AtticBox · A family archive, kept close">
-<meta property="og:description" content="Moments inside every tape, every word searchable, every face found, and a gallery the whole family can open. On your Mac, $60 once at the introductory price.">
+<meta property="og:title" content="AtticBox · From the attic to the whole family">
+<meta property="og:description" content="One person keeps the library. The family fill in what only they remember. Everyone can watch it, search every word of it and find themselves in it.">
 <meta property="og:image" content="https://atticbox.app/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,7 +22,7 @@
 <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
 </head>
 <body>
-<a class="skip" href="#features">Skip to features</a>
+<a class="skip" href="#story">Skip to the story</a>
 
 <!-- Shared drawings: scenes for the illustrated photos and tapes, and line icons. -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -162,119 +162,239 @@
   <symbol id="i-file" viewBox="0 0 24 24"><path d="M6.5 3.5h7l4 4v13h-11z"/><path d="M13.5 3.5v4h4"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5z"/></symbol>
   <symbol id="i-gift" viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11M12 9c-1.5-3.5-5.5-4-5.5-1.5S9.5 9 12 9zm0 0c1.5-3.5 5.5-4 5.5-1.5S14.5 9 12 9z"/></symbol>
-  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4.5h-4.5"/></symbol>
   <symbol id="i-infinity" viewBox="0 0 24 24"><path d="M12 12c-2-2.7-3.6-4-5.5-4a4 4 0 0 0 0 8c1.9 0 3.5-1.3 5.5-4zm0 0c2 2.7 3.6 4 5.5 4a4 4 0 0 0 0-8c-1.9 0-3.5 1.3-5.5 4z"/></symbol>
   <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="10" rx="1.5"/><path d="M3 18.5h18"/></symbol>
   <symbol id="i-drive" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="2.5"/><path d="M7 12h.01M14 12h3.5"/></symbol>
+  <symbol id="s-falls" viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice">
+    <rect width="160" height="100" fill="url(#g-day2)"/>
+    <path d="M0 20 18 10 30 20 44 8 60 22V32H0Z" fill="#3F5E46"/>
+    <path d="M100 30 112 12 126 22 140 8 160 16V30Z" fill="#355640"/>
+    <path d="M0 30 40 27 58 34V100H0Z" fill="#6B5A48"/>
+    <path d="M100 34 122 27 160 29V100H100Z" fill="#5E4E3E"/>
+    <path d="M58 34H100V88H58Z" fill="#E9EEF0"/>
+    <path d="M64 36v48M72 36v50M80 36v47M88 36v50M95 36v46" stroke="#C6D3D6" stroke-width="1.6"/>
+    <rect y="84" width="160" height="16" fill="#8FA7A4"/>
+    <path d="M44 89c12-5 24 4 36 0s24-5 36 0" stroke="#F1F4F2" stroke-width="2" fill="none" opacity=".85"/>
+  </symbol>
+
+  <symbol id="s-palms" viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice">
+    <rect width="160" height="100" fill="url(#g-sea)"/>
+    <circle cx="122" cy="24" r="11" fill="#F1D5A0"/>
+    <rect y="56" width="160" height="16" fill="#5F9396"/>
+    <path d="M8 61h24M70 65h30M120 60h24" stroke="#A9C9C8" stroke-width="1.2"/>
+    <path d="M0 70Q80 62 160 72V100H0Z" fill="#E2C48E"/>
+    <path d="M34 94C36 76 41 59 50 42" stroke="#6E5330" stroke-width="3" fill="none"/>
+    <path d="M50 42c-10-6-22-4-28 2M50 42c-4-10-14-14-22-12M50 42c8-8 20-8 26-2M50 42c6 2 14 10 14 18M50 42c-8 4-14 12-14 20" stroke="#3F6B4A" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M128 94c2-14 6-26 12-36" stroke="#6E5330" stroke-width="2.4" fill="none"/>
+    <path d="M140 58c-8-4-16-2-20 2M140 58c-2-8-10-10-16-8M140 58c6-6 14-6 18-2M140 58c4 2 10 8 10 13" stroke="#4A7A56" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <circle cx="84" cy="63" r="7" fill="#4B2E20"/><path d="M72 94c0-12 5-18 12-18s12 6 12 18Z" fill="#B5604B"/>
+    <circle cx="105" cy="67" r="6.2" fill="#5C3A26"/><path d="M94 94c0-10 4.5-15.5 11-15.5s11 5.5 11 15.5Z" fill="#E0A63E"/>
+  </symbol>
+
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18h10.5a4 4 0 0 0 .7-7.9A6 6 0 0 0 7 9.5 4.3 4.3 0 0 0 7 18z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.4"/><path d="M11 18.5h2"/></symbol>
+  <symbol id="i-tablet" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2.4"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-message" viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z"/></symbol>
+  <symbol id="i-usb" viewBox="0 0 24 24"><rect x="7.5" y="9" width="9" height="12.5" rx="1.8"/><path d="M9.5 9V3.5h5V9M11.2 6h.01M12.8 6h.01"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12.5" rx="2"/><path d="M8.5 20.5h7"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4.5 19.5l1-4.2L16 4.8l3.2 3.2L8.7 18.5z"/><path d="M13.8 7l3.2 3.2"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5z"/></symbol>
+  <symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .8-1 1.5v.4M12 16.6h.01"/></symbol>
+  <symbol id="i-library" viewBox="0 0 24 24"><path d="M4 5.5h3.5v14H4zM9 5.5h3.5v14H9z"/><path d="M14.3 6.4l3.4-.9 3.3 13.4-3.3.9z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 19.5S4 14.8 4 9.3A4 4 0 0 1 12 7.6a4 4 0 0 1 8 1.7c0 5.5-8 10.2-8 10.2z"/></symbol>
 </svg>
 
 <header class="hero" id="top">
   <div class="wrap topbar">
     <a class="brand" href="#top"><img src="assets/icon-128.png" width="36" height="36" alt=""><span>AtticBox</span></a>
     <nav aria-label="Main">
-      <a href="#features">Features</a>
+      <a href="#story">The story</a>
+      <a href="#apps">The apps</a>
       <a href="#privacy">Privacy</a>
-      <a href="#everything">Everything</a>
       <a class="keep" href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
     </nav>
   </div>
   <div class="wrap hero-copy">
     <img class="hero-icon" src="assets/icon-256.png" srcset="assets/icon-256.png 1x, assets/icon-512.png 2x" width="156" height="156" alt="The AtticBox icon: a photo and a film frame tucked into an archival box.">
-    <p class="eyebrow">A family archive · kept close</p>
-    <h1>Your family’s tapes and photos, <em>finally in order.</em></h1>
-    <p class="lede">AtticBox turns a drive full of digitized home movies and scanned photos into a family archive: who’s in each one, when and where it happened, and every word that was said. It all happens on your Mac, and everything it makes opens without it.</p>
+    <p class="eyebrow">AtticBox Library · Editor · Viewer</p>
+    <h1>From the attic <em>to the whole family.</em></h1>
+    <p class="lede">AtticBox turns a drive of digitized tapes and scanned photos into a family archive. One person keeps the library on their Mac. The family fill in what only they remember, from their phones. Then everyone can watch it, search every word of it and find themselves in it, without filling up their phones.</p>
     <div class="actions">
-      <a class="btn btn-gold" href="#features">See what it does <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      <a class="btn btn-ghost" href="#pricing">$60, once</a>
+      <a class="btn btn-gold" href="#story">Read one family’s story <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-ghost" href="#pricing">$60 once · Editor and Viewer free</a>
     </div>
-    <p class="hero-note">Coming soon to the Mac App Store. No subscription, no account, nothing uploaded.</p>
+    <p class="hero-note">Coming soon to the App Store. No AtticBox account.</p>
   </div>
 </header>
 
 <main>
-  <div class="wrap showcase">
-    <div class="window" role="img" aria-label="The AtticBox window: a green sidebar with People, Faces, Timelines, Events, Places, To Review, All Media, Recordings and Photos, beside a grid of family photos and tapes with their years and running times.">
-      <div class="sidebar" aria-hidden="true">
-        <div class="lights"><i></i><i></i><i></i></div>
-        <div class="sb-project">The Marsh Family<small>1,284 photos and videos</small></div>
-        <div class="sb-item"><svg class="icon"><use href="#i-people"/></svg>People<b>64</b></div>
-        <div class="sb-item"><svg class="icon"><use href="#i-face"/></svg>Faces<b>212</b></div>
-        <div class="sb-item"><svg class="icon"><use href="#i-timeline"/></svg>Timelines<b>3</b></div>
-        <div class="sb-item"><svg class="icon"><use href="#i-event"/></svg>Events<b>18</b></div>
-        <div class="sb-item"><svg class="icon"><use href="#i-pin"/></svg>Places<b>41</b></div>
-        <div class="sb-item"><svg class="icon"><use href="#i-review"/></svg>To Review<b>126</b></div>
-        <div class="sb-gap"></div>
-        <div class="sb-item on"><svg class="icon"><use href="#i-grid"/></svg>All Media<b>1,284</b></div>
-        <div class="sb-item"><svg class="icon"><use href="#i-film"/></svg>Recordings<b>46</b></div>
-        <div class="sb-item"><svg class="icon"><use href="#i-photo"/></svg>Photos<b>1,238</b></div>
-        <div class="sb-gap"></div>
-        <div class="sb-item"><svg class="icon"><use href="#i-export"/></svg>Export</div>
-      </div>
-      <div class="main" aria-hidden="true">
-        <div class="main-head">
-          <h3>All Media</h3><span>1,284 items</span>
-          <div class="search"><svg class="icon"><use href="#i-search"/></svg>Search memories, people, dialogue…</div>
-        </div>
-        <div class="chips"><span>Every year ▾</span><span>Everyone ▾</span><span>All folders ▾</span><span>Included ▾</span></div>
-        <div class="grid">
-          <div class="tile"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-xmas" width="160" height="100"/></svg><span class="duration">1:42:10</span></div><b>Christmas morning</b><small><em>1989</em> · 6 moments</small></div>
-          <div class="tile photo"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-lake" width="160" height="100"/></svg></div><b>Lake house dock</b><small><em>1978</em> · Ruth, Walter</small></div>
-          <div class="tile"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-dusk" width="160" height="100"/></svg><span class="duration">58:31</span></div><b>Road trip down the coast</b><small><em>1992</em> · 4 moments</small></div>
-          <div class="tile photo"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-portrait" width="160" height="100"/></svg></div><b>Ruth and Walter</b><small><em>~1962</em> · Wedding portrait</small></div>
-          <div class="tile"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-party" width="160" height="100"/></svg><span class="duration">47:05</span></div><b>June’s birthday</b><small><em>1991</em> · 3 moments</small></div>
-          <div class="tile photo"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-cabin" width="160" height="100"/></svg></div><b>Summer at the cabin</b><small><em>1987</em> · Tom, Carol</small></div>
-          <div class="tile photo"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-beach" width="160" height="100"/></svg></div><b>Beach day, Long Bay</b><small><em>1984</em> · Long Bay</small></div>
-          <div class="tile"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-snow" width="160" height="100"/></svg><span class="duration">22:16</span></div><b>The sledding hill</b><small><em>1990</em> · 2 moments</small></div>
+  <div class="wrap devices">
+    <figure class="device tablet" role="img" aria-label="AtticBox Viewer on an iPad, playing the Christmas morning tape from 1989 with the caption “Merry Christmas from Thunder Bay!”">
+      <div class="tablet-body" aria-hidden="true">
+        <div class="screen">
+          <div class="v-video">
+            <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-xmas" width="160" height="100"/></svg>
+            <span class="v-caption"><small>Grace Okafor</small>Merry Christmas from Thunder Bay!</span>
+          </div>
+          <div class="v-title"><b>Christmas morning</b><small>1989 · Thunder Bay · 6 moments</small></div>
         </div>
       </div>
-    </div>
+      <figcaption><b>AtticBox Viewer</b>on Tobi’s iPad in Lagos</figcaption>
+    </figure>
+
+    <figure class="device mac" role="img" aria-label="AtticBox Library on a Mac: a green sidebar with People, Faces, Timelines, Events and Places, beside a grid of the Okafor–Lindqvist family’s photos and tapes.">
+      <div class="window" aria-hidden="true">
+        <div class="sidebar">
+          <div class="lights"><i></i><i></i><i></i></div>
+          <div class="sb-project">The Okafor–Lindqvist Family<small>1,284 photos and videos</small></div>
+          <div class="sb-item"><svg class="icon"><use href="#i-people"/></svg>People<b>38</b></div>
+          <div class="sb-item"><svg class="icon"><use href="#i-face"/></svg>Faces<b>212</b></div>
+          <div class="sb-item"><svg class="icon"><use href="#i-timeline"/></svg>Timelines<b>3</b></div>
+          <div class="sb-item"><svg class="icon"><use href="#i-event"/></svg>Events<b>18</b></div>
+          <div class="sb-item"><svg class="icon"><use href="#i-pin"/></svg>Places<b>24</b></div>
+          <div class="sb-gap"></div>
+          <div class="sb-item on"><svg class="icon"><use href="#i-grid"/></svg>All Media<b>1,284</b></div>
+          <div class="sb-item"><svg class="icon"><use href="#i-film"/></svg>Recordings<b>46</b></div>
+          <div class="sb-item"><svg class="icon"><use href="#i-photo"/></svg>Photos<b>1,238</b></div>
+          <div class="sb-gap"></div>
+          <div class="sb-item"><svg class="icon"><use href="#i-people"/></svg>Sharing</div>
+          <div class="sb-item"><svg class="icon"><use href="#i-export"/></svg>Export</div>
+        </div>
+        <div class="main">
+          <div class="main-head">
+            <h3>All Media</h3><span>62% complete</span>
+            <div class="search"><svg class="icon"><use href="#i-search"/></svg>Search, even what was said</div>
+          </div>
+          <div class="chips"><span>Every year ▾</span><span>Everyone ▾</span><span>All folders ▾</span></div>
+          <div class="grid">
+            <div class="tile"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-xmas" width="160" height="100"/></svg><span class="duration">1:42:10</span></div><b>Christmas morning</b><small><em>1989</em> · 6 moments</small></div>
+            <div class="tile photo"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-portrait" width="160" height="100"/></svg></div><b>Grace and Samuel</b><small><em>1959</em> · Lagos</small></div>
+            <div class="tile"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-falls" width="160" height="100"/></svg><span class="duration">58:31</span></div><b>Kakabeka Falls</b><small><em>1996</em> · 4 moments</small></div>
+            <div class="tile"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-party" width="160" height="100"/></svg><span class="duration">47:05</span></div><b>Amara’s first birthday</b><small><em>1985</em> · 3 moments</small></div>
+            <div class="tile photo"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-palms" width="160" height="100"/></svg></div><b>Bar Beach</b><small><em>1991</em> · Lagos</small></div>
+            <div class="tile"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-snow" width="160" height="100"/></svg><span class="duration">22:16</span></div><b>Biscuit’s first snow</b><small><em>1990</em> · 2 moments</small></div>
+            <div class="tile photo"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-cabin" width="160" height="100"/></svg></div><b>Aunt Rosa’s cabin</b><small><em>1988</em> · Rosa, Ngozi</small></div>
+            <div class="tile"><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-lake" width="160" height="100"/></svg><span class="duration">1:03:40</span></div><b>Lake Superior</b><small><em>1993</em> · 5 moments</small></div>
+          </div>
+        </div>
+      </div>
+      <figcaption><b>AtticBox Library</b>on Theo’s Mac</figcaption>
+    </figure>
+
+    <figure class="device phone" role="img" aria-label="AtticBox Editor on an iPhone, asking “Is this Adaeze Okafor?” about a face in a photo from Lagos, with Yes, No and Don’t Know.">
+      <div class="phone-body" aria-hidden="true">
+        <div class="screen">
+          <div class="p-nav"><span>‹ Home</span><b>Questions</b></div>
+          <div class="p-photo"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-palms" width="160" height="100"/></svg><i class="facebox"></i></div>
+          <p class="p-q">Is this Adaeze Okafor?</p>
+          <span class="p-btn primary">Yes</span>
+          <span class="p-btn">No, Someone Else</span>
+          <span class="p-btn">Don’t Know</span>
+          <div class="p-progress"><span class="ring" style="--p:62"></span><span>The library is 62% complete</span></div>
+        </div>
+      </div>
+      <figcaption><b>AtticBox Editor</b>on Ngozi’s iPhone</figcaption>
+    </figure>
   </div>
 
-  <section class="wrap intro" aria-labelledby="intro-title">
-    <p class="eyebrow">Made for the box that came back</p>
-    <h2 id="intro-title">The tapes came back as files. Now what?</h2>
-    <p class="lede">Digitizing services and library memory labs hand back a folder of long recordings named TAPE_07.MP4 and a thousand scans named SCAN_0347.JPG. Somewhere in there is the moment Grandpa opened his new camera. AtticBox helps you find it, name it, and keep it for good.</p>
-    <div class="before-after">
-      <div class="ba raw">
-        <h3>What the digitizer sent</h3>
-        <ul>
-          <li><span>TAPE_01.MP4</span><span>2:03:44</span></li>
-          <li><span>TAPE_02.MP4</span><span>1:58:10</span></li>
-          <li><span>TAPE_03.MP4</span><span>1:42:10</span></li>
-          <li><span>TAPE_04.MP4</span><span>2:00:02</span></li>
-          <li><span>SCAN_0001.JPG</span><span>4.2 MB</span></li>
-          <li><span>SCAN_0002.JPG</span><span>3.9 MB</span></li>
-          <li><span>… 1,236 more</span><span></span></li>
-        </ul>
-      </div>
-      <div class="arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></div>
-      <div class="ba sorted">
-        <h3>What TAPE_03 became</h3>
-        <ul>
-          <li><em>0:00</em><span>Stockings by the fire</span><small>Lake house</small></li>
-          <li><em>18:24</em><span>Opening presents</span><small>Ruth, June, Tom</small></li>
-          <li><em>41:37</em><span>Grandpa’s new camera</span><small>Walter</small></li>
-          <li><em>1:12:05</em><span>Breakfast at the big table</span><small>Everyone</small></li>
-          <li><em>1989</em><span>Christmas morning</span><small>Dec 25, 1989</small></li>
-        </ul>
-      </div>
-    </div>
+  <section class="wrap intro" id="story" aria-labelledby="intro-title">
+    <p class="eyebrow">One family’s story</p>
+    <h2 id="intro-title">Meet the Okafor–Lindqvists.</h2>
+    <p class="lede">Grace and Samuel Okafor married in Lagos in 1959 and made a home in Thunder Bay, Ontario. The year their first grandchild was born, Samuel bought a camcorder, and he filmed nearly everything until it wore out. This is how their grandson Theo got those tapes out of a box and in front of the whole family.</p>
+    <ul class="cast">
+      <li><svg class="avatar" viewBox="0 0 60 60" style="--bg:#DCE5D6;--fg:#7A4E34" aria-hidden="true"><use href="#s-face"/></svg><b>Theo</b><span>Grandson</span><em><svg class="icon" aria-hidden="true"><use href="#i-library"/></svg>The Librarian</em></li>
+      <li><svg class="avatar" viewBox="0 0 60 60" style="--bg:#EADFC6;--fg:#5A3825" aria-hidden="true"><use href="#s-face"/></svg><b>Ngozi</b><span>Theo’s mom</span><em><svg class="icon" aria-hidden="true"><use href="#i-pencil"/></svg>Editor</em></li>
+      <li><svg class="avatar" viewBox="0 0 60 60" style="--bg:#D5E1DE;--fg:#8A5A3C" aria-hidden="true"><use href="#s-face"/></svg><b>Amara</b><span>Theo’s sister</span><em><svg class="icon" aria-hidden="true"><use href="#i-pencil"/></svg>Editor</em></li>
+      <li><svg class="avatar" viewBox="0 0 60 60" style="--bg:#EDE2CF;--fg:#9A6A48" aria-hidden="true"><use href="#s-face"/></svg><b>Aunt Rosa</b><span>Family by choice</span><em><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Viewer</em></li>
+      <li><svg class="avatar" viewBox="0 0 60 60" style="--bg:#D9E2CF;--fg:#4A2C1E" aria-hidden="true"><use href="#s-face"/></svg><b>Cousin Tobi</b><span>In Lagos</span><em><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Viewer</em></li>
+      <li><svg class="avatar" viewBox="0 0 60 60" style="--bg:#E6D7B6;--fg:#4B2E20" aria-hidden="true"><use href="#s-face"/></svg><b>Grace and Samuel</b><span>1938–2015 · 1935–2001</span><em><svg class="icon" aria-hidden="true"><use href="#i-film"/></svg>In nearly every tape</em></li>
+    </ul>
   </section>
 
-  <div id="features">
-    <section class="wrap feature" aria-labelledby="f-moments">
+  <div id="chapters">
+    <section class="wrap feature chapter" aria-labelledby="c1">
       <div class="feature-copy">
-        <p class="eyebrow">Moments</p>
-        <h2 id="f-moments">Mark the moments inside every tape.</h2>
-        <p class="lede">Pause, type a name, press Return. Each moment gets its own date, place, people and notes. Marks under the slider show what’s coming up, and the list follows along as the tape plays.</p>
+        <p class="eyebrow"><span class="no">1</span>The attic</p>
+        <h2 id="c1">A box behind the Christmas lights.</h2>
+        <p class="lede">When the family finally sold Grandma Grace’s house, Theo went up to clear the attic. Behind the Christmas lights was a box: 46 tapes labelled in his grandfather’s handwriting, and shoeboxes of photos going back to Lagos.</p>
+        <p class="lede">Everyone had always meant to do something with them.</p>
+      </div>
+      <div class="panel attic" role="img" aria-label="A cardboard box in a dim attic, marked “Samuel’s tapes, do not throw out!”, full of videotapes labelled Xmas 89, Amara 1st, Lagos 91, Kakabeka and Biscuit, beside a coil of Christmas lights and a spill of old photos.">
+        <svg viewBox="0 0 420 300" aria-hidden="true">
+          <rect width="420" height="300" fill="url(#g-room)"/>
+          <path d="M-10 150 160 -10M60 170 240 -10M330 -10 430 90" stroke="#5E4A34" stroke-width="10" opacity=".55"/>
+          <path d="M300 0 420 0 420 120Z" fill="#F1D5A0" opacity=".1"/>
+          <path d="M318 0 420 0 420 60 250 250 190 250Z" fill="#F1D5A0" opacity=".07"/>
+          <rect y="250" width="420" height="50" fill="#3A2C1E"/>
+          <path d="M0 266H420M0 284H420M70 250v16M210 266v18M330 250v16M140 284v16M290 284v16" stroke="#2C2117" stroke-width="2"/>
+          <ellipse cx="215" cy="256" rx="125" ry="9" fill="#120D08" opacity=".45"/>
+          <path d="M110 160 210 160 192 128 86 136Z" fill="#A87B48"/>
+          <path d="M210 160 310 160 336 136 230 128Z" fill="#9C7040"/>
+          <g>
+            <rect x="128" y="92" width="26" height="80" rx="2" fill="#1D1D1F"/><rect x="133" y="97" width="16" height="60" fill="#F4EEDC"/>
+            <text transform="translate(144 154) rotate(-90)" class="hand">XMAS ’89</text>
+            <rect x="158" y="100" width="26" height="80" rx="2" fill="#26262A"/><rect x="163" y="105" width="16" height="52" fill="#FBF7EE"/>
+            <text transform="translate(174 154) rotate(-90)" class="hand">AMARA 1st</text>
+            <rect x="188" y="88" width="26" height="80" rx="2" fill="#1D1D1F"/><rect x="193" y="93" width="16" height="64" fill="#F1E3C0"/>
+            <text transform="translate(204 154) rotate(-90)" class="hand">LAGOS ’91</text>
+            <rect x="218" y="96" width="26" height="80" rx="2" fill="#2B2A2E"/><rect x="223" y="101" width="16" height="56" fill="#F4EEDC"/>
+            <text transform="translate(234 154) rotate(-90)" class="hand">KAKABEKA</text>
+            <rect x="248" y="92" width="26" height="80" rx="2" fill="#1D1D1F"/><rect x="253" y="97" width="16" height="60" fill="#FBF7EE"/>
+            <text transform="translate(264 154) rotate(-90)" class="hand">BISCUIT!!</text>
+            <rect x="278" y="104" width="22" height="80" rx="2" fill="#26262A"/><rect x="283" y="109" width="12" height="48" fill="#F1E3C0"/>
+            <text transform="translate(292 154) rotate(-90)" class="hand">No. 14</text>
+          </g>
+          <rect x="110" y="160" width="200" height="92" fill="#C49A64"/>
+          <rect x="110" y="160" width="200" height="8" fill="#A87B48" opacity=".6"/>
+          <rect x="196" y="160" width="28" height="92" fill="#D8C29A" opacity=".55"/>
+          <text x="210" y="200" text-anchor="middle" class="marker">SAMUEL’S TAPES</text>
+          <text x="210" y="222" text-anchor="middle" class="marker small">do not throw out!</text>
+          <g transform="rotate(-8 360 240)"><rect x="330" y="214" width="58" height="42" fill="#FBF7EE"/><rect x="334" y="218" width="50" height="34" fill="#B89F74"/></g>
+          <g transform="rotate(10 350 250)"><rect x="318" y="226" width="58" height="42" fill="#F4EEDC"/><rect x="322" y="230" width="50" height="34" fill="#86A6A4"/></g>
+          <path d="M20 248c20-18 50-18 60 0s-40 14-50 4 14-30 44-20" stroke="#2F5A3C" stroke-width="2" fill="none"/>
+          <g><circle cx="24" cy="244" r="3.4" fill="#E0A63E"/><circle cx="42" cy="234" r="3.4" fill="#B5604B"/><circle cx="62" cy="234" r="3.4" fill="#7FB08C"/><circle cx="78" cy="246" r="3.4" fill="#F1D5A0"/><circle cx="56" cy="254" r="3.4" fill="#86A6C4"/><circle cx="34" cy="252" r="3.4" fill="#E0A63E"/><circle cx="60" cy="243" r="3.4" fill="#B5604B"/></g>
+        </svg>
+      </div>
+    </section>
+
+    <div class="band">
+      <section class="wrap feature flip chapter" aria-labelledby="c2">
+        <div class="feature-copy">
+          <p class="eyebrow"><span class="no">2</span>The drive</p>
+          <h2 id="c2">Back on a drive. Now what?</h2>
+          <p class="lede">Theo took the box to a digitizing service. Three weeks later it came back as a USB drive: 88 hours of video named TAPE_01.MP4 to TAPE_46.MP4, and 1,238 scans named SCAN_0001.JPG and on.</p>
+          <p class="lede">Everything was there. None of it could be found.</p>
+        </div>
+        <div class="panel drive" role="img" aria-label="The drive the digitizing service sent back: long recordings named TAPE_01 to TAPE_04, each about two hours, and scans named SCAN_0001 and SCAN_0002, with 1,236 more.">
+          <div aria-hidden="true">
+            <div class="drive-head"><svg class="icon"><use href="#i-drive"/></svg><b>FAMILY TAPES</b><small>USB drive · 46 videos, 1,238 photos</small></div>
+            <ul class="raw-list">
+              <li><span>TAPE_01.MP4</span><span>2:03:44</span></li>
+              <li><span>TAPE_02.MP4</span><span>1:58:10</span></li>
+              <li><span>TAPE_03.MP4</span><span>1:42:10</span></li>
+              <li><span>TAPE_04.MP4</span><span>2:00:02</span></li>
+              <li><span>SCAN_0001.JPG</span><span>4.2 MB</span></li>
+              <li><span>SCAN_0002.JPG</span><span>3.9 MB</span></li>
+              <li><span>… 1,236 more</span><span></span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="wrap feature chapter" aria-labelledby="c3">
+      <div class="feature-copy">
+        <p class="eyebrow"><span class="no">3</span>The Librarian</p>
+        <h2 id="c3">Theo becomes the family’s Librarian.</h2>
+        <p class="lede">He got AtticBox Library for his Mac and added the drive, leaving the files where they were. Over the next few nights it found the faces in every photo and tape, and wrote captions for every word that was said, all on his Mac. By the weekend he’d marked the moments inside the tapes he knew best.</p>
         <ul class="checks">
-          <li>Times read 1:23, just as the player shows them, and “Use playhead” sets a start or end to the frame on screen.</li>
-          <li>Float the video in Picture in Picture, make it big, and keep logging.</li>
-          <li>Poster frames, preview sheets and a color timeline for every recording.</li>
+          <li>Moments inside every tape, each with its own date, place and people.</li>
+          <li>Captions from Apple’s speech recognition, and every word searchable.</li>
+          <li>Faces found and gathered by likeness. Nobody is named until someone says so.</li>
         </ul>
       </div>
-      <div class="panel player" role="img" aria-label="A Christmas tape from 1989 playing, with four moments marked under its slider and the moment now playing highlighted in the list below.">
+      <div class="panel player" role="img" aria-label="TAPE_03, now titled Christmas morning, 1989, playing in AtticBox Library, with four moments marked under its slider and the one playing highlighted in the list below.">
         <div aria-hidden="true">
           <div class="video">
             <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-xmas" width="160" height="100"/></svg>
@@ -295,7 +415,7 @@
           <ol class="mlist">
             <li class="m1"><time>0:00</time><span>Stockings by the fire</span></li>
             <li class="m2"><time>18:24</time><span>Opening presents</span></li>
-            <li class="m3"><time>41:37</time><span>Grandpa’s new camera</span></li>
+            <li class="m3"><time>41:37</time><span>Grandpa’s new snowblower</span></li>
             <li class="m4"><time>1:12:05</time><span>Breakfast at the big table</span></li>
           </ol>
         </div>
@@ -303,279 +423,289 @@
     </section>
 
     <div class="band">
-      <section class="wrap feature flip" aria-labelledby="f-search">
+      <section class="wrap feature flip chapter" aria-labelledby="c4">
         <div class="feature-copy">
-          <p class="eyebrow">Captions and search</p>
-          <h2 id="f-search">Search for what was said.</h2>
-          <p class="lede">AtticBox writes captions for your recordings with Apple’s speech recognition, right on your Mac, then lets you search every word. Click a line to jump straight to it.</p>
+          <p class="eyebrow"><span class="no">4</span>The Editors</p>
+          <h2 id="c4">Some things only Mom knows.</h2>
+          <p class="lede">Half the faces, Theo couldn’t name. Who were the cousins at Bar Beach? Which summer was Kakabeka Falls? So he shared the library with his mom and his sister. Ngozi and Amara got AtticBox Editor, free, on their iPhones, and it asked them what nobody had written down, one tape at a time.</p>
           <ul class="checks">
-            <li>One search box covers titles, dates, people, places, tags, moments and dialogue.</li>
-            <li>Import SRT or WebVTT captions you already have, and correct any line by hand.</li>
-            <li>Search keeps working with the media drive unplugged, and from Spotlight too.</li>
+            <li>Questions anyone can answer in a minute: Is this Adaeze? When was this filmed? What happens from 12:00 to 30:00?</li>
+            <li>They name faces, add dates, places and stories, title moments, and fix a caption that heard “Thunder Bay” as “thunder bear”.</li>
+            <li>Every change comes back to Theo’s Mac, with who made it and what it was before.</li>
           </ul>
         </div>
-        <div class="panel" role="img" aria-label="A search for “happy birthday” finding June’s birthday tape from 1991, with three lines of dialogue and the times they were said.">
+        <div class="panel editors" role="img" aria-label="Ngozi’s iPhone asking “Is this Adaeze Okafor?” about a face in a photo from Lagos, beside the list on Theo’s Mac of what family have added: Ngozi named 14 faces, and Amara dated Kakabeka Falls to July 1996.">
+          <div aria-hidden="true" class="editors-inner">
+            <div class="phone-body small">
+              <div class="screen">
+                <div class="p-nav"><span>‹ Home</span><b>Questions</b></div>
+                <div class="p-photo"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-palms" width="160" height="100"/></svg><i class="facebox"></i></div>
+                <p class="p-q">Is this Adaeze Okafor?</p>
+                <span class="p-btn primary">Yes</span>
+                <span class="p-btn">No, Someone Else</span>
+                <span class="p-btn">Don’t Know</span>
+                <span class="p-btn">A Stranger</span>
+              </div>
+            </div>
+            <div class="from-family">
+              <b>From Family</b>
+              <small>On Theo’s Mac</small>
+              <ul>
+                <li><span class="initial n">N</span><div><b>Ngozi</b> named 14 faces<small>Adaeze Okafor, Chidi Okafor, Rosa Delgado…</small></div></li>
+                <li><span class="initial a">A</span><div><b>Amara</b> dated Kakabeka Falls<small>July 1996 · before: no date</small></div></li>
+                <li><span class="initial a">A</span><div><b>Amara</b> titled a moment<small>“Biscuit steals the turkey”, 1:02:40</small></div></li>
+                <li><span class="initial n">N</span><div><b>Ngozi</b> fixed a caption<small>before: “Merry Christmas from thunder bear!”</small></div></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="wrap feature chapter" aria-labelledby="c5">
+      <div class="feature-copy">
+        <p class="eyebrow"><span class="no">5</span>The people</p>
+        <h2 id="c5">Built around the people in it.</h2>
+        <p class="lede">Every person gets a page: when and where they were born, who their family are, and every photo and tape they’re in, with how old they were in each. There’s room for the family as it really is: Grace’s name before she married, the year she came to Canada, Aunt Rosa, who isn’t related to anyone and hasn’t missed a Christmas since 1979, and Biscuit.</p>
+        <ul class="checks">
+          <li>Partners, children, step-families, adoptions, and family by choice.</li>
+          <li>Names in parts: birth names, married names and the names everyone actually used.</li>
+          <li>Whoever was behind the camera gets the credit, even when they’re never in the picture.</li>
+        </ul>
+      </div>
+      <div class="panel tree" role="img" aria-label="A family tree: Grace and Samuel Okafor, married in Lagos in 1959; their daughter Ngozi and her husband Erik Lindqvist; and their children Amara and Theo. Aunt Rosa Delgado is linked as family by choice, and Biscuit the dog as a family pet.">
+        <svg viewBox="0 0 420 252" aria-hidden="true">
+          <path class="link" d="M190 40H230M210 40V84H112V100M185 124H215M200 124V172M115 172H305M115 172V190M305 172V190"/>
+          <text class="tag" x="216" y="79">m. 1959, Lagos</text>
+          <text class="tag" x="206" y="160">m. 1983</text>
+          <rect class="card-rect" x="20" y="14" width="170" height="52" rx="12"/>
+          <circle class="avatar" cx="44" cy="40" r="14"/><circle class="avatar-figure dark" cx="44" cy="36" r="5"/><path class="avatar-figure dark" d="M35 50c0-5 4-7.5 9-7.5s9 2.5 9 7.5z"/>
+          <text class="name" x="66" y="37">Samuel Okafor</text><text class="dates" x="66" y="54">1935–2001</text>
+          <rect class="card-rect" x="230" y="14" width="170" height="52" rx="12"/>
+          <circle class="avatar" cx="254" cy="40" r="14"/><circle class="avatar-figure dark" cx="254" cy="36" r="5"/><path class="avatar-figure dark" d="M245 50c0-5 4-7.5 9-7.5s9 2.5 9 7.5z"/>
+          <text class="name" x="276" y="37">Grace Okafor</text><text class="dates" x="276" y="54">née Eze, 1938–2015</text>
+          <rect class="card-rect" x="40" y="100" width="145" height="48" rx="12"/>
+          <text class="name" x="112" y="121" text-anchor="middle">Ngozi Lindqvist</text><text class="dates" x="112" y="137" text-anchor="middle">née Okafor, b. 1962</text>
+          <rect class="card-rect" x="215" y="100" width="130" height="48" rx="12"/>
+          <text class="name" x="280" y="121" text-anchor="middle">Erik Lindqvist</text><text class="dates" x="280" y="137" text-anchor="middle">b. 1960</text>
+          <rect class="card-rect" x="55" y="190" width="120" height="50" rx="12"/>
+          <text class="name" x="115" y="211" text-anchor="middle">Amara</text><text class="dates" x="115" y="228" text-anchor="middle">b. 1984 · Editor</text>
+          <rect class="card-rect sel" x="245" y="190" width="120" height="50" rx="12"/>
+          <text class="name" x="305" y="211" text-anchor="middle">Theo</text><text class="dates" x="305" y="228" text-anchor="middle">b. 1987 · Librarian</text>
+        </svg>
+        <div class="formats" aria-hidden="true"><span>Rosa Delgado · family by choice</span><span>Biscuit · dog, 1990–2004</span><span>GEDCOM 7</span></div>
+      </div>
+    </section>
+
+    <div class="band">
+      <section class="wrap feature flip chapter" aria-labelledby="c6">
+        <div class="feature-copy">
+          <p class="eyebrow"><span class="no">6</span>The stories</p>
+          <h2 id="c6">Stories, made together.</h2>
+          <p class="lede">From their phones and Theo’s Mac, they gathered moments into Events: the wedding from a dozen photos, Christmas 1989 from two tapes. Then Timelines. Amara made “Grandma Grace, Lagos to Thunder Bay”, a life from 1938 to 2015. Ngozi made one for Biscuit.</p>
+          <ul class="checks">
+            <li>An Event takes moments from different tapes and photos, in any order, with titles between them.</li>
+            <li>A Timeline puts Events in order, by date or by hand, with a few words for each.</li>
+            <li>Play an Event or a whole Timeline, from the Mac or a phone.</li>
+          </ul>
+        </div>
+        <div class="panel" role="img" aria-label="A timeline called Grandma Grace, Lagos to Thunder Bay, with four Events from 1959 to 1996, made by Amara.">
           <div aria-hidden="true">
-            <div class="searchbar"><svg class="icon"><use href="#i-search"/></svg><span>happy birthday<span class="caret"></span></span></div>
-            <p class="scope">Searching titles, people, places, tags, moments and every word spoken</p>
-            <div class="result">
-              <div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-party" width="160" height="100"/></svg><span class="duration">47:05</span></div>
-              <div>
-                <b>June’s birthday</b>
-                <small>1991 · Ruth, June, Tom · Lake house</small>
-                <div class="cue"><em>12:04</em><span>“Okay, everybody, one, two, three… <mark>happy birthday</mark> to you”</span></div>
-                <div class="cue"><em>12:31</em><span>“<mark>Happy birthday</mark>, dear June!”</span></div>
-                <div class="cue"><em>31:47</em><span>“Say <mark>happy birthday</mark> to Grandma on the phone”</span></div>
+            <div class="tl-head"><b>Grandma Grace, Lagos to Thunder Bay</b><span>Made by Amara · Chronological</span></div>
+            <ol class="tl-track">
+              <li><span class="yr">1959</span><span class="dot"></span><div class="tl-card"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-portrait" width="160" height="100"/></svg><div><b>The wedding day</b><small>12 photos</small></div></div></li>
+              <li><span class="yr">1961</span><span class="dot"></span><div class="tl-card"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-snow" width="160" height="100"/></svg><div><b>The first winter</b><small>8 photos</small></div></div></li>
+              <li><span class="yr">1989</span><span class="dot"></span><div class="tl-card"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-xmas" width="160" height="100"/></svg><div><b>Christmas morning</b><small>2 tapes · 6 moments</small></div></div></li>
+              <li><span class="yr">1996</span><span class="dot"></span><div class="tl-card"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-falls" width="160" height="100"/></svg><div><b>Kakabeka Falls</b><small>1 tape · 9 photos</small></div></div></li>
+            </ol>
+            <div class="tl-presets formats"><span>Play Timeline</span><span>Vertical</span><span>Horizontal</span><span>Archive</span><span>Modern</span></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="wrap feature chapter" aria-labelledby="c7">
+      <div class="feature-copy">
+        <p class="eyebrow"><span class="no">7</span>The family</p>
+        <h2 id="c7">A copy for everyone.</h2>
+        <p class="lede">Then Theo shared it with the rest of the family. Most of them got an invitation in Messages and opened it in AtticBox Viewer, free on their iPhones and iPads.</p>
+        <p class="lede">For Uncle Emeka, who has never owned an iPhone, and Farmor in Sweden, who wanted something to hold, Theo put the family gallery on USB sticks. It opens in any web browser, with no app and no internet.</p>
+        <ul class="checks">
+          <li>The Viewer shows what the Librarian shares. Any photo or tape can stay on the Librarian’s Mac.</li>
+          <li>AtticBox fits the gallery to the stick you have, and says so before it starts.</li>
+          <li>Galleries and exports are open files that will outlast any app, this one included.</li>
+        </ul>
+      </div>
+      <div class="panel share" role="img" aria-label="A family group chat in Messages: Theo sends an invitation to The Okafor–Lindqvist Family in AtticBox Viewer, and Aunt Rosa replies that she’s in. Beside it, a USB stick labelled Okafor–Lindqvist, holding the family gallery sized to fit 64 GB.">
+        <div aria-hidden="true" class="share-inner">
+          <div class="msgs">
+            <div class="msg-head"><b>Family</b><small>Ngozi, Amara, Rosa, Tobi and 9 more</small></div>
+            <p class="bubble me">Grandpa’s tapes are all in here now, with captions. Start with Christmas ’89.</p>
+            <div class="bubble me link"><img src="assets/icon-128.png" width="40" height="40" alt=""><div><b>The Okafor–Lindqvist Family</b><small>AtticBox Viewer · from Theo</small></div></div>
+            <p class="bubble them"><small>Rosa</small>I’m in! Is that me in the yellow coat??</p>
+            <p class="bubble them"><small>Tobi</small>Watching from Lagos 🙌🏾</p>
+          </div>
+          <div class="stick">
+            <svg viewBox="0 0 120 220">
+              <rect x="38" y="6" width="44" height="40" rx="4" class="metal"/>
+              <rect x="48" y="16" width="8" height="8" class="hole"/><rect x="64" y="16" width="8" height="8" class="hole"/>
+              <rect x="22" y="42" width="76" height="168" rx="14" class="body"/>
+              <rect x="32" y="84" width="56" height="84" rx="4" class="label"/>
+              <text x="60" y="110" text-anchor="middle" class="hand">OKAFOR–</text>
+              <text x="60" y="126" text-anchor="middle" class="hand">LINDQVIST</text>
+              <text x="60" y="152" text-anchor="middle" class="hand small">64 GB</text>
+            </svg>
+            <p><b>The family gallery</b><small>Fits: 41 GB of 64 GB</small><small>Opens in any browser</small></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="band finale">
+      <section class="wrap feature flip chapter" aria-labelledby="c8">
+        <div class="feature-copy">
+          <p class="eyebrow"><span class="no">8</span>Christmas, again</p>
+          <h2 id="c8">“Holy crappola!”</h2>
+          <p class="lede">That December, in Lagos, cousin Tobi typed “crappola” into the Viewer, half as a joke. Up came Christmas 1989, at 41:37: Grandpa Samuel unwrapping a snowblower and saying the thing he always said.</p>
+          <p class="lede">Tobi was eleven when his grandfather died. He played it three times, then called his dad.</p>
+          <p class="lede strong">Every word on every tape can be found now, by anyone in the family, on their own phone.</p>
+        </div>
+        <div class="device tablet wide" role="img" aria-label="AtticBox Viewer on an iPad, searching for “crappola” and finding Christmas morning, 1989, at 41:37, where Samuel Okafor says “Holy crappola! Ngozi, look at the size of this thing!”, with a Play From 41:37 button.">
+          <div class="tablet-body" aria-hidden="true">
+            <div class="screen viewer-search">
+              <div class="searchbar"><svg class="icon"><use href="#i-search"/></svg><span>crappola<span class="caret"></span></span></div>
+              <p class="scope">Searching titles, people, places, moments and every word said</p>
+              <div class="result">
+                <div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-xmas" width="160" height="100"/></svg><span class="duration">1:42:10</span></div>
+                <div>
+                  <b>Christmas morning</b>
+                  <small>1989 · Thunder Bay · Samuel, Grace, Ngozi, Amara, Theo</small>
+                  <div class="cue"><em>41:37</em><span><i>Samuel Okafor</i> “<mark>Holy crappola!</mark> Ngozi, look at the size of this thing!”</span></div>
+                  <span class="pill-btn primary"><svg class="icon"><use href="#i-play"/></svg>Play From 41:37</span>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </section>
     </div>
+  </div>
 
-    <section class="wrap feature" aria-labelledby="f-faces">
-      <div class="feature-copy">
-        <p class="eyebrow">Faces</p>
-        <h2 id="f-faces">Find every face, then decide who’s who.</h2>
-        <p class="lede">Apple’s Vision framework finds faces in your photos and in frames sampled across every tape. AtticBox gathers the ones that look alike and asks: is this June? Untick the mistakes and confirm a page at a time.</p>
-        <ul class="checks">
-          <li>Nobody is named until you say so, and Undo takes back any decision.</li>
-          <li>Jump from a portrait to the exact moment it appears in the tape.</li>
-          <li>Confirmed faces feed people search, moments, Events and exports.</li>
-        </ul>
+  <section class="wrap space" id="space" aria-labelledby="space-title">
+    <div class="space-head">
+      <p class="eyebrow">The space it takes</p>
+      <h2 id="space-title">One person’s iCloud. Nobody else’s.</h2>
+      <p class="lede">Sharing a family archive usually means everyone needs room for all of it. With AtticBox, the Librarian keeps it, and the family keep only what they’re watching.</p>
+    </div>
+    <div class="flow">
+      <article>
+        <svg class="icon" aria-hidden="true"><use href="#i-drive"/></svg>
+        <h3>On the Librarian’s drive</h3>
+        <p>The originals, at full quality, exactly as they came back. They stay where they are.</p>
+      </article>
+      <div class="arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></div>
+      <article>
+        <svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg>
+        <h3>In the Librarian’s iCloud</h3>
+        <p>Copies made for phones, about 200 MB for each hour of tape. Theo’s 88 hours take about 18 GB.</p>
+      </article>
+      <div class="arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></div>
+      <article>
+        <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+        <h3>On everyone else’s phone</h3>
+        <p>Only the videos they’re watching, up to a limit they choose, and Done clears one. No iCloud space of their own.</p>
+      </article>
+    </div>
+    <p class="fineprint">It runs on what Apple already gives every family: iCloud to keep it, Messages to invite, and the Apple Account everyone already has. There’s no AtticBox account to make and no AtticBox server in the middle.</p>
+  </section>
+
+  <div class="band">
+    <section class="wrap apps-section" id="apps" aria-labelledby="apps-title">
+      <div class="apps-head">
+        <p class="eyebrow">Three apps, one library</p>
+        <h2 id="apps-title">Something for everyone in the family.</h2>
+        <p class="lede">The Librarian buys AtticBox Library once. Everyone else’s apps are free.</p>
       </div>
-      <div class="panel" role="img" aria-label="A review queue titled Possible June: eight face portraits from photos and tapes, seven selected and one left out, with a Confirm this page button.">
-        <div aria-hidden="true">
-          <div class="faces-head"><b>Possible June</b><span>24 portraits · page 1 of 3</span></div>
-          <div class="portraits">
-            <div class="portrait"><svg viewBox="0 0 60 60" style="--bg:#C9D6C2;--fg:#4A6853"><use href="#s-face"/></svg></div>
-            <div class="portrait"><svg viewBox="0 0 60 60" style="--bg:#E3D4B4;--fg:#7A5E3E"><use href="#s-face"/></svg><time>12:31</time></div>
-            <div class="portrait"><svg viewBox="0 0 60 60" style="--bg:#BFD0CE;--fg:#3F5E5A"><use href="#s-face"/></svg></div>
-            <div class="portrait off"><svg viewBox="0 0 60 60" style="--bg:#D9CDB8;--fg:#5E4A3A"><use href="#s-face"/></svg><time>41:02</time></div>
-            <div class="portrait"><svg viewBox="0 0 60 60" style="--bg:#D5DECB;--fg:#556F59"><use href="#s-face"/></svg><time>3:18</time></div>
-            <div class="portrait"><svg viewBox="0 0 60 60" style="--bg:#EADBC0;--fg:#86694A"><use href="#s-face"/></svg></div>
-            <div class="portrait"><svg viewBox="0 0 60 60" style="--bg:#C7D3D6;--fg:#46606A"><use href="#s-face"/></svg><time>1:07:44</time></div>
-            <div class="portrait"><svg viewBox="0 0 60 60" style="--bg:#DCD3BF;--fg:#6E5638"><use href="#s-face"/></svg></div>
-          </div>
-          <div class="face-actions"><span class="pill-btn primary">Confirm this page</span><span class="pill-btn">Undo</span><small>7 of 8 selected</small></div>
-        </div>
+      <div class="apps">
+        <article class="app">
+          <div class="app-top"><span class="app-icon"><svg class="icon" aria-hidden="true"><use href="#i-library"/></svg></span><div><h3>AtticBox Library</h3><small>Mac and iPad</small></div><span class="app-price">$60 once</span></div>
+          <p class="who">For the Librarian, who keeps the originals.</p>
+          <ul>
+            <li>Add drives of digitized tapes, scans and Apple Photos albums</li>
+            <li>Faces, captions and moments, worked out on the Mac</li>
+            <li>Family trees, places, Events and Timelines</li>
+            <li>Share with family through iCloud</li>
+            <li>Export galleries, video-editor projects and open files</li>
+          </ul>
+        </article>
+        <article class="app">
+          <div class="app-top"><span class="app-icon"><svg class="icon" aria-hidden="true"><use href="#i-pencil"/></svg></span><div><h3>AtticBox Editor</h3><small>iPhone and iPad</small></div><span class="app-price free">Free</span></div>
+          <p class="who">For the family who help fill it in.</p>
+          <ul>
+            <li>Questions to answer, one tape at a time</li>
+            <li>Name faces; add dates, places and stories</li>
+            <li>Title moments, fix captions, add family</li>
+            <li>Make Events and Timelines</li>
+            <li>Watch any shared video, downloaded as needed</li>
+          </ul>
+        </article>
+        <article class="app">
+          <div class="app-top"><span class="app-icon"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><div><h3>AtticBox Viewer</h3><small>iPhone and iPad</small></div><span class="app-price free">Free</span></div>
+          <p class="who">For everyone, to watch and find.</p>
+          <ul>
+            <li>Watch the tapes, with captions</li>
+            <li>Search every word that was said</li>
+            <li>Browse by person, Event, Timeline and place</li>
+            <li>Open a shared library from a Messages invitation</li>
+            <li>Or a gallery from a USB stick, in Files</li>
+          </ul>
+          <p class="later"><svg class="icon" aria-hidden="true"><use href="#i-tv"/></svg>On the way: AtticBox Viewer for Apple TV.</p>
+        </article>
       </div>
     </section>
-
-    <div class="band">
-      <section class="wrap feature flip" aria-labelledby="f-family">
-        <div class="feature-copy">
-          <p class="eyebrow">People and families</p>
-          <h2 id="f-family">Families, the way families actually work.</h2>
-          <p class="lede">Build a family tree from the people in your pictures: parents, partners, children and siblings, birth and married names, adoptions and step-families. Every person gets a page with a timeline of the photos and videos they’re in, and how old they were in each.</p>
-          <ul class="checks">
-            <li>Friends, godparents and neighbours get a place too.</li>
-            <li>Dates as they really are: 1952, about 1952, before 1990, 1950 or 1955.</li>
-            <li>Take your tree to MacFamilyTree, Reunion, Gramps, Ancestry and other genealogy apps.</li>
-          </ul>
-        </div>
-        <div class="panel tree" role="img" aria-label="A family tree: Walter and Ruth Marsh, married in 1956, with three children, June, Thomas and Carol. June is selected.">
-          <svg viewBox="0 0 420 250" aria-hidden="true">
-            <path class="link" d="M190 50H230M210 50V112M85 112H335M85 112V136M210 112V136M335 112V136"/>
-            <text class="tag" x="217" y="92">m. 1956</text>
-            <rect class="card-rect" x="10" y="22" width="180" height="56" rx="12"/>
-            <circle class="avatar" cx="36" cy="50" r="15"/><circle class="avatar-figure" cx="36" cy="46" r="5.5"/><path class="avatar-figure" d="M26 61c0-5 4.5-8 10-8s10 3 10 8z"/>
-            <text class="name" x="60" y="47">Walter Marsh</text><text class="dates" x="60" y="64">1931–2004</text>
-            <rect class="card-rect" x="230" y="22" width="180" height="56" rx="12"/>
-            <circle class="avatar" cx="256" cy="50" r="15"/><circle class="avatar-figure" cx="256" cy="46" r="5.5"/><path class="avatar-figure" d="M246 61c0-5 4.5-8 10-8s10 3 10 8z"/>
-            <text class="name" x="280" y="47">Ruth Marsh</text><text class="dates" x="280" y="64">née Ellis, 1934–2019</text>
-            <rect class="card-rect sel" x="25" y="136" width="120" height="56" rx="12"/>
-            <text class="name" x="85" y="160" text-anchor="middle">June Price</text><text class="dates" x="85" y="177" text-anchor="middle">b. 1958 · 212 photos</text>
-            <rect class="card-rect" x="150" y="136" width="120" height="56" rx="12"/>
-            <text class="name" x="210" y="160" text-anchor="middle">Thomas Marsh</text><text class="dates" x="210" y="177" text-anchor="middle">b. 1960 · adopted</text>
-            <rect class="card-rect" x="275" y="136" width="120" height="56" rx="12"/>
-            <text class="name" x="335" y="160" text-anchor="middle">Carol Marsh</text><text class="dates" x="335" y="177" text-anchor="middle">b. ~1963</text>
-            <text class="tag" x="85" y="218" text-anchor="middle">SELECTED · ←↑→↓ TO MOVE</text>
-          </svg>
-          <div class="formats" aria-hidden="true"><span>GEDCOM 7</span><span>GEDCOM 5.5.1</span><span>GEDZIP with portraits</span></div>
-        </div>
-      </section>
-    </div>
-
-    <section class="wrap feature" aria-labelledby="f-places">
-      <div class="feature-copy">
-        <p class="eyebrow">Places</p>
-        <h2 id="f-places">Put every memory on the map.</h2>
-        <p class="lede">Pin the lake house, the church, the old school. Search by name or address, or move the crosshair to the spot yourself and say how sure you are, from “this exact house” to “somewhere in the county”.</p>
-        <ul class="checks">
-          <li>Locations are written into the photos and videos themselves, where Apple Photos and other apps find them.</li>
-          <li>Built on OpenStreetMap, with an offline map you can include in your gallery.</li>
-          <li>Each place lists its photos, tapes, moments, Events, and who was born, married or died there.</li>
-        </ul>
-      </div>
-      <div class="panel map" role="img" aria-label="A map with a lake, a park and roads, and a pin on the lake house with a gold circle showing how exact the location is.">
-        <svg viewBox="0 0 420 300" aria-hidden="true">
-          <rect class="land" width="420" height="300"/>
-          <path class="park" d="M300 20c40-6 90 8 104 40s-10 60-50 62-74-14-84-42 0-56 30-60z"/>
-          <path class="water" d="M-10 170c40-30 90-40 140-26s80 50 130 52 90-20 170-10v124H-10z"/>
-          <path class="water" d="M150 60c20-12 50-8 60 10s-4 40-26 44-48-4-50-24 4-24 16-30z"/>
-          <path class="road" d="M-10 120C80 110 150 132 230 128S360 100 430 108"/>
-          <path class="road" d="M250 -10C246 50 256 90 236 128S226 220 232 310"/>
-          <path class="minor" d="M60 -10C70 40 66 80 80 116M330 128c6 30 2 50 20 66M120 120c10 20 30 30 70 36M300 60c-20 20-40 40-58 64"/>
-          <circle cx="282" cy="160" r="40" fill="#C99E5C" fill-opacity=".18" stroke="#C99E5C" stroke-width="1.5"/>
-          <path class="pin" d="M282 160c-12-13-17-21-17-29a17 17 0 0 1 34 0c0 8-5 16-17 29z"/>
-          <circle cx="282" cy="131" r="6" fill="#F1D5A0"/>
-          <text class="label" x="70" y="235">Long Lake</text>
-          <text class="label" x="330" y="56">Pine Ridge Park</text>
-          <text class="attribution" x="412" y="292" text-anchor="end">© OpenStreetMap contributors</text>
-        </svg>
-        <div class="place-card" aria-hidden="true">
-          <b>The lake house</b>
-          <small>14 Shore Road</small>
-          <small>212 photos · 9 tapes · 31 moments</small>
-          <span class="exact">● Exact spot</span>
-        </div>
-      </div>
-    </section>
-
-    <div class="band">
-      <section class="wrap feature flip" aria-labelledby="f-stories">
-        <div class="feature-copy">
-          <p class="eyebrow">Events and timelines</p>
-          <h2 id="f-stories">Tell the story, not just the file list.</h2>
-          <p class="lede">Gather moments from different tapes and photos into an Event, like a wedding filmed on two cameras. Then arrange Events into timelines: a life, a house, a decade. Preview them as you build.</p>
-          <ul class="checks">
-            <li>Use the same tape more than once, and the same Event on as many timelines as you like.</li>
-            <li>Vertical or horizontal layouts, archival or modern themes, compact or roomy.</li>
-            <li>Export an Event as clips cut straight from the originals, without re-encoding.</li>
-          </ul>
-        </div>
-        <div class="panel" role="img" aria-label="A timeline called The lake house years with four Events from 1978 to 1992.">
-          <div aria-hidden="true">
-            <div class="tl-head"><b>The lake house years</b><span>Chronological · Archive theme</span></div>
-            <ol class="tl-track">
-              <li><span class="yr">1978</span><span class="dot"></span><div class="tl-card"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-lake" width="160" height="100"/></svg><div><b>Building the dock</b><small>12 photos</small></div></div></li>
-              <li><span class="yr">1984</span><span class="dot"></span><div class="tl-card"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-beach" width="160" height="100"/></svg><div><b>Long Bay weekend</b><small>8 photos · 1 tape</small></div></div></li>
-              <li><span class="yr">1989</span><span class="dot"></span><div class="tl-card"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-xmas" width="160" height="100"/></svg><div><b>Christmas morning</b><small>4 moments</small></div></div></li>
-              <li><span class="yr">1992</span><span class="dot"></span><div class="tl-card"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-dusk" width="160" height="100"/></svg><div><b>The last summer</b><small>2 tapes</small></div></div></li>
-            </ol>
-            <div class="tl-presets formats"><span>Vertical</span><span>Horizontal</span><span>Archive</span><span>Modern</span></div>
-          </div>
-        </div>
-      </section>
-    </div>
-
-    <section class="wrap feature" aria-labelledby="f-gallery">
-      <div class="feature-copy">
-        <p class="eyebrow">Sharing</p>
-        <h2 id="f-gallery">A gallery anyone in the family can open.</h2>
-        <p class="lede">Export your archive to a drive or a shared folder as a family gallery. It opens in Safari, Chrome or Firefox straight from the folder, with no app, no server and no internet connection. Relatives never have to buy anything.</p>
-        <ul class="checks">
-          <li>Videos with captions, searchable dialogue, people, Events, timelines and a map.</li>
-          <li>A TV and media-library export with Kodi-ready artwork and NFO files.</li>
-          <li>Copies are checked byte for byte, and an interrupted export picks up where it stopped.</li>
-        </ul>
-      </div>
-      <div class="browser" role="img" aria-label="The exported family gallery open in a web browser from a drive, showing tabs for Timelines, All media, Videos, Photos, Events, Places and People, and a grid of memories.">
-        <div aria-hidden="true">
-          <div class="browser-bar"><div class="lights"><i></i><i></i><i></i></div><div class="address">file:///Volumes/Family Drive/Marsh Family Archive/index.html</div></div>
-          <div class="gallery">
-            <div class="g-top"><div class="g-brand"><span>▤</span> AtticBox</div><div class="g-pill">A family archive · kept close</div></div>
-            <div class="g-pill">The family collection</div>
-            <h4>The Marsh family</h4>
-            <div class="g-tabs"><span>Timelines</span><span class="on">All media</span><span>Videos</span><span>Photos</span><span>Events</span><span>Places</span><span>People</span></div>
-            <div class="g-search">Search memories, people, dialogue…</div>
-            <div class="g-grid">
-              <div><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-cabin" width="160" height="100"/></svg></div><b>Summer at the cabin</b><small><em>1987</em> · Tom, Carol</small></div>
-              <div><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-xmas" width="160" height="100"/></svg><span class="duration">1:42:10</span></div><b>Christmas morning</b><small><em>1989</em> · 6 moments</small></div>
-              <div><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-portrait" width="160" height="100"/></svg></div><b>Ruth and Walter</b><small><em>~1962</em></small></div>
-              <div><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-snow" width="160" height="100"/></svg><span class="duration">22:16</span></div><b>The sledding hill</b><small><em>1990</em></small></div>
-              <div><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-party" width="160" height="100"/></svg><span class="duration">47:05</span></div><b>June’s birthday</b><small><em>1991</em></small></div>
-              <div><div class="thumb"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><use href="#s-lake" width="160" height="100"/></svg></div><b>Lake house dock</b><small><em>1978</em></small></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="band">
-      <section class="wrap feature flip" aria-labelledby="f-files">
-        <div class="feature-copy">
-          <p class="eyebrow">Built to last</p>
-          <h2 id="f-files">An archive that outlives AtticBox.</h2>
-          <p class="lede">Your family’s history shouldn’t depend on any one app, this one included. AtticBox writes what you’ve learned into the files themselves and beside them, in open formats that other software already reads.</p>
-          <ul class="checks">
-            <li>Titles, dates, people and places inside your photos (EXIF, IPTC, XMP) and videos (MP4 and QuickTime metadata).</li>
-            <li>Chapters, captions and cover art embedded without re-encoding a single frame.</li>
-            <li>Every change previewed first, with a verified backup of each original before it’s touched.</li>
-          </ul>
-        </div>
-        <div class="panel files" role="img" aria-label="An exported archive folder: the gallery’s index.html, family-tree.ged files, places as GeoJSON, KML and CSV, and folders of videos and photos with their metadata files.">
-          <ul aria-hidden="true">
-            <li><div class="row dir"><svg class="icon"><use href="#i-folder"/></svg><span>Marsh Family Archive</span></div>
-              <ul>
-                <li><div class="row"><svg class="icon"><use href="#i-globe"/></svg><span>index.html</span></div><div class="tags"><span>The family gallery</span><span>Opens in any browser</span></div></li>
-                <li><div class="row"><svg class="icon"><use href="#i-family"/></svg><span>family-tree.ged · family-tree-5.5.1.ged</span></div><div class="tags"><span>GEDCOM 7</span><span>GEDCOM 5.5.1</span></div></li>
-                <li><div class="row"><svg class="icon"><use href="#i-pin"/></svg><span>places.geojson · places.kml · locations.csv</span></div></li>
-                <li><div class="row dir"><svg class="icon"><use href="#i-folder"/></svg><span>Videos</span></div>
-                  <ul>
-                    <li><div class="row dir"><svg class="icon"><use href="#i-folder"/></svg><span>1989 - Christmas morning [5f2c9a1e]</span></div>
-                      <ul>
-                        <li><div class="row"><svg class="icon"><use href="#i-film"/></svg><span>1989 - Christmas morning [5f2c9a1e].mp4</span></div><div class="tags"><span>Title</span><span>Date</span><span>People</span><span>Chapters</span><span>Captions</span><span>Cover art</span><span>Location</span></div></li>
-                        <li><div class="row dim"><svg class="icon"><use href="#i-file"/></svg><span>+ .nfo · .srt · .vtt · poster.jpg · metadata.json</span></div></li>
-                      </ul>
-                    </li>
-                  </ul>
-                </li>
-                <li><div class="row dir"><svg class="icon"><use href="#i-folder"/></svg><span>Photos</span></div>
-                  <ul>
-                    <li><div class="row"><svg class="icon"><use href="#i-photo"/></svg><span>1978 - Lake house dock [a41b07c3].jpg</span></div><div class="tags"><span>EXIF GPS</span><span>IPTC</span><span>XMP people</span><span>Original pixels</span></div></li>
-                  </ul>
-                </li>
-              </ul>
-            </li>
-          </ul>
-        </div>
-      </section>
-    </div>
   </div>
 
   <section class="wrap privacy" id="privacy" aria-labelledby="privacy-title">
     <div class="privacy-head">
       <p class="eyebrow">Privacy</p>
-      <h2 id="privacy-title">Your family stays in your house.</h2>
-      <p class="lede">AtticBox has no account, no cloud and no analytics. Face detection and speech recognition run on your Mac with Apple’s own frameworks. Your photos, recordings and family tree never leave it.</p>
+      <h2 id="privacy-title">Your family stays in your family.</h2>
+      <p class="lede">AtticBox has no account, no servers of its own and no analytics. Faces and captions are worked out on the Librarian’s Mac with Apple’s own frameworks. When you share, it goes through your iCloud to the people you invite, and nowhere else.</p>
     </div>
     <div class="trio">
       <article>
         <svg class="icon" aria-hidden="true"><use href="#i-cloud-off"/></svg>
-        <h3>Nothing uploaded</h3>
-        <p>No frames, audio, faces or names are sent anywhere. Your originals stay where they are, on your own drives.</p>
+        <h3>Nothing sent to us</h3>
+        <p>No frames, audio, faces or names come to AtticBox. There’s nowhere for them to go: we don’t run a server.</p>
       </article>
       <article>
         <svg class="icon" aria-hidden="true"><use href="#i-user-off"/></svg>
         <h3>No AtticBox account</h3>
-        <p>Nothing to sign up for or sign in to, and no server that has to stay running for your archive to keep working.</p>
+        <p>Nothing to sign up for. Family use the Apple Account they already have, and the library keeps working without us.</p>
       </article>
       <article>
         <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>
-        <h3>No tracking</h3>
-        <p>No analytics, ads or telemetry. AtticBox doesn’t count what you do or report what’s in your archive.</p>
+        <h3>You choose what’s shared</h3>
+        <p>Sharing is off until the Librarian turns it on. Any photo or tape can stay on the Mac, and anyone can be removed.</p>
       </article>
     </div>
-    <p class="fineprint">The only online parts are optional: map tiles from OpenFreeMap and place search from Photon. They receive the part of the map you’re looking at and the place names you type, nothing else. You can turn both off in Settings and keep working with coordinates.</p>
+    <p class="fineprint">The other online parts are optional: map tiles from OpenFreeMap and place search from Photon. They receive the part of the map you’re looking at and the place names you type, nothing else. You can turn both off in Settings and keep working with coordinates.</p>
   </section>
 
   <div class="band">
     <section class="wrap mac" aria-labelledby="mac-title">
       <div class="mac-head">
-        <p class="eyebrow">Made for the Mac</p>
-        <h2 id="mac-title">A Mac app, through and through.</h2>
-        <p class="lede">Native, fast, and built the way Mac apps are supposed to be, from the menus to the windows.</p>
+        <p class="eyebrow">Built for Apple devices</p>
+        <h2 id="mac-title">Native on the Mac, the iPad and the iPhone.</h2>
+        <p class="lede">Each app is built the way Apple’s own are, from the menus to the share sheet.</p>
       </div>
       <div class="mac-grid">
-        <div><svg class="icon" aria-hidden="true"><use href="#i-undo"/></svg><b>Undo everything</b><p>Every change, from any window, named in the Edit menu.</p></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-undo"/></svg><b>Undo everything</b><p>Every change can be taken back, on the Mac or a phone.</p></div>
         <div><svg class="icon" aria-hidden="true"><use href="#i-keyboard"/></svg><b>Keyboard all the way</b><p>Every section and action is in the menu bar, with shortcuts.</p></div>
-        <div><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg><b>Windows of their own</b><p>Open photos, tapes, Events and timelines side by side.</p></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg><b>Invitations in Messages</b><p>Invite family as you’d send a photo: by Messages, Mail or a link.</p></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg><b>Your own iCloud</b><p>Changes travel between your family’s devices, with no server of ours.</p></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg><b>Windows of their own</b><p>Open photos, tapes, Events and Timelines side by side on the Mac.</p></div>
         <div><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><b>Spotlight and Quick Look</b><p>Find a person or a place from Spotlight. Press Space to see an original.</p></div>
-        <div><svg class="icon" aria-hidden="true"><use href="#i-drag"/></svg><b>Drag and drop</b><p>Drag photos into Mail or Messages. Drop folders on the Dock icon to add them.</p></div>
-        <div><svg class="icon" aria-hidden="true"><use href="#i-pip"/></svg><b>Picture in Picture</b><p>Float a tape over your work, as big as you like, and keep logging.</p></div>
-        <div><svg class="icon" aria-hidden="true"><use href="#i-contrast"/></svg><b>Light, dark and high contrast</b><p>Easy-to-read contrast by default, with a high-contrast mode on top.</p></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-contrast"/></svg><b>Light, dark and larger text</b><p>Readable contrast by default, and text that grows with your settings.</p></div>
         <div><svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg><b>Long jobs, handled</b><p>Progress on the Dock icon, a notification when it’s done, and no sleeping mid-job.</p></div>
       </div>
     </section>
@@ -593,13 +723,22 @@
         <ul>
           <li>Add folders of photos and videos from any drive; the originals stay where they are</li>
           <li>Videos: MP4, MOV, M4V, AVCHD (MTS and M2TS), DVD folders and MPEG, MiniDV, AVI, MKV and 3GP. Photos: JPEG, HEIC, PNG, TIFF, WebP and camera RAW</li>
+          <li>Albums from Apple Photos, brought in with their dates and places</li>
           <li>An MP4 copy of each video in an older format, so it plays everywhere</li>
-          <li>A library for each family, with its own people and places</li>
+          <li>How complete each photo, tape and person is, and what’s still missing</li>
+          <li>Exact copies folded together, and look-alikes to choose between</li>
           <li>Keep a library on an external drive and open it on any of your Macs</li>
-          <li>Grid and table views, with editing right in the table</li>
-          <li>A To Review queue to sign off each photo and tape</li>
-          <li>Hide items from browsing and exports without deleting anything</li>
-          <li>Rescans keep every title, caption, face and moment</li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3><svg class="icon" aria-hidden="true"><use href="#i-pencil"/></svg>Family helping</h3>
+        <ul>
+          <li>Share a library with the family you invite, through your iCloud</li>
+          <li>Questions for them, one tape at a time, from faces to dates to moments</li>
+          <li>“Don’t know” and “a stranger” are answers too</li>
+          <li>Every change from family listed on the Mac, with who made it and what it was before</li>
+          <li>Phone-sized copies of the videos, so nobody needs the originals</li>
+          <li>A space limit on each phone, and Done to clear a video</li>
         </ul>
       </div>
       <div class="group">
@@ -607,27 +746,17 @@
         <ul>
           <li>Moments with their own dates, places, people, tags and notes</li>
           <li>Marks under the slider for every moment, and a list that follows playback</li>
-          <li>Times shown and typed as 1:23 or 1:02:03, with “Use playhead” buttons</li>
-          <li>Collapsible moment cards, with Expand all and Collapse all</li>
+          <li>Preview frames as you hover over the slider</li>
+          <li>Who was speaking, and who was behind the camera</li>
           <li>Picture in Picture, and a player that grows with the window</li>
-          <li>Poster frames, preview sheets and a color timeline</li>
-        </ul>
-      </div>
-      <div class="group">
-        <h3><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>Photos</h3>
-        <ul>
-          <li>Title, date, place, description, tags and people for every photo</li>
-          <li>Dates as precise as you know them: a day, a month, a year, “about” or a range</li>
-          <li>Scanner dates are never mistaken for the day a photo was taken</li>
-          <li>Metadata written losslessly; the pixels are never touched</li>
         </ul>
       </div>
       <div class="group">
         <h3><svg class="icon" aria-hidden="true"><use href="#i-captions"/></svg>Captions and search</h3>
         <ul>
           <li>Captions from Apple’s on-device speech recognition, in the languages your Mac supports</li>
-          <li>Import SRT and WebVTT, and edit any caption</li>
-          <li>Search dialogue along with titles, dates, people, places, tags and moments</li>
+          <li>Import SRT and WebVTT, and correct any line, on the Mac or a phone</li>
+          <li>Search what was said along with titles, dates, people, places, tags and moments</li>
           <li>Search works with the media drive unplugged</li>
           <li>Photos, videos and people in Spotlight, if you want them there</li>
         </ul>
@@ -637,20 +766,19 @@
         <ul>
           <li>On-device face detection in photos and in frames sampled from each tape</li>
           <li>Suggested groups for each person across the whole library</li>
-          <li>Confirm a page at a time, or everything you’ve selected</li>
-          <li>Open the full frame, or play the tape from that moment</li>
-          <li>Merge duplicate people, keeping their other names</li>
+          <li>Cats and dogs found too, for the family pets</li>
+          <li>Find faces on a paused frame, or draw one the scan missed</li>
           <li>Nothing named without you, and Undo for every decision</li>
         </ul>
       </div>
       <div class="group">
         <h3><svg class="icon" aria-hidden="true"><use href="#i-family"/></svg>Families</h3>
         <ul>
-          <li>A family tree with grandparents, parents, siblings, partners and children</li>
-          <li>Birth, adopted, foster and step relationships</li>
-          <li>Birth names, married names and other names</li>
-          <li>Person pages with a timeline of every photo and tape they’re in, and their age in each</li>
-          <li>Friends, godparents and neighbours as connections</li>
+          <li>Parents, partners, children and siblings, with birth, adopted, foster and step relationships</li>
+          <li>Remarriages, and family by choice</li>
+          <li>Names in parts: birth names, married names and other names</li>
+          <li>Life events: arriving in a new country, a naming ceremony, coming of age, a transition</li>
+          <li>Person pages with every photo and tape they’re in, and their age in each</li>
           <li>Export GEDCOM 7, GEDCOM 5.5.1 and GEDZIP, linked to your photos and videos</li>
         </ul>
       </div>
@@ -659,32 +787,29 @@
         <ul>
           <li>OpenStreetMap maps, with search by name or address</li>
           <li>How exact each pin is, from the very spot to a whole region</li>
-          <li>Look in Apple Maps for satellite views (nothing from it is saved)</li>
-          <li>Rename, merge and delete places, with Undo</li>
-          <li>Wikidata and GeoNames identifiers that other software understands</li>
+          <li>Maps on phones too, for family adding places</li>
           <li>Locations written into photos and videos</li>
           <li>Online maps can be switched off entirely</li>
         </ul>
       </div>
       <div class="group">
-        <h3><svg class="icon" aria-hidden="true"><use href="#i-event"/></svg>Events and timelines</h3>
+        <h3><svg class="icon" aria-hidden="true"><use href="#i-event"/></svg>Events and Timelines</h3>
         <ul>
-          <li>Events built from photos and video ranges from any folder</li>
-          <li>Preview an Event as it will play</li>
+          <li>Events built from moments, photos and parts of tapes from any folder</li>
+          <li>Titles on their own or over the pictures</li>
           <li>Timelines in date order, or in the order you choose</li>
-          <li>Presentation presets: layout, theme, covers, people and spacing</li>
-          <li>Event and timeline exports as lossless clips</li>
+          <li>Play an Event or a whole Timeline</li>
+          <li>Made and changed on the Mac or a phone</li>
         </ul>
       </div>
       <div class="group">
-        <h3><svg class="icon" aria-hidden="true"><use href="#i-export"/></svg>Export and sharing</h3>
+        <h3><svg class="icon" aria-hidden="true"><use href="#i-export"/></svg>Export</h3>
         <ul>
           <li>A family gallery that opens from a drive in any browser, without the internet</li>
-          <li>An offline map in the gallery, if you want one</li>
+          <li>Sized to fit the drive or stick you have</li>
+          <li>Projects for DaVinci Resolve, Kdenlive and Shotcut, linked to the originals</li>
           <li>A TV and media-library export with Kodi-ready NFO files</li>
-          <li>Exact copies checked with SHA-256, or MP4s with metadata embedded and no re-encoding</li>
           <li>Interrupted exports resume where they stopped</li>
-          <li>Places as GeoJSON, KML and CSV for Google Earth and map apps</li>
         </ul>
       </div>
       <div class="group">
@@ -692,19 +817,8 @@
         <ul>
           <li>Preview every change before it touches your files</li>
           <li>A verified backup of each original before it’s changed</li>
-          <li>Catalog saves that can’t be left half-written, with the previous version kept</li>
-          <li>Undo for every change, from any window</li>
-          <li>Recovery for a file update interrupted by a crash or power cut</li>
-        </ul>
-      </div>
-      <div class="group">
-        <h3><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg>Mac and accessibility</h3>
-        <ul>
-          <li>Menu commands and keyboard shortcuts for every section and action</li>
-          <li>Light, dark and high contrast, with readable contrast by default</li>
-          <li>Quick Look, drag and drop, Share, and Copy to paste originals anywhere</li>
-          <li>Editors in their own windows, listed in the Window menu</li>
-          <li>Dock progress and notifications for long jobs</li>
+          <li>Catalog saves that can’t be left half-written</li>
+          <li>Files are never deleted, even when copies are folded together</li>
         </ul>
       </div>
     </div>
@@ -717,20 +831,19 @@
           <p class="eyebrow">Introductory offer</p>
           <h2 id="pricing-title" class="visually-hidden">Pricing</h2>
           <p class="price">$60<small>once</small></p>
-          <p>Buy it once on the Mac App Store and it’s yours: every feature, every update, on every Mac you use. Buy it at the introductory price and you’ll never pay again, whatever it costs later.</p>
-          <!-- When the App Store listing is live, replace this with Apple's official "Download on the Mac App Store"
+          <p>Buy AtticBox Library once and it’s yours, with every feature. AtticBox Editor and AtticBox Viewer are free for everyone in the family.</p>
+          <!-- When the App Store listing is live, replace this with Apple's official "Download on the App Store"
                badge (from Apple's marketing resources, unaltered) linking to the listing. -->
-          <span class="btn btn-gold soon">Coming soon to the Mac App Store</span>
+          <span class="btn btn-gold soon">Coming soon to the App Store</span>
         </div>
         <ul class="price-list">
           <li><svg class="icon" aria-hidden="true"><use href="#i-infinity"/></svg><div><b>Every feature</b><span>Nothing to unlock: no tiers, add-ons or in-app purchases.</span></div></li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg><div><b>Every Mac you use</b><span>Install it on each Mac signed in to your Apple Account.</span></div></li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg><div><b>Your family too</b><span>Family Sharing lets up to five family members use it.</span></div></li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg><div><b>Free updates</b><span>No paid upgrades, no subscription.</span></div></li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg><div><b>Relatives never pay</b><span>Exported galleries and archives open in any browser, free.</span></div></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg><div><b>Every Mac and iPad you use</b><span>Install it on each one signed in to your Apple Account.</span></div></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><div><b>Free for the family</b><span>Editor and Viewer cost nothing, and galleries open in any browser.</span></div></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg><div><b>No storage plan to buy from us</b><span>Sharing uses the Librarian’s own iCloud.</span></div></li>
         </ul>
       </div>
-      <p class="never">No subscription. No AtticBox account. No ads, no tracking, no storage plans.</p>
+      <p class="never">No AtticBox account. No ads, no tracking, no storage plans.</p>
     </section>
   </div>
 
@@ -738,40 +851,48 @@
     <div class="faq-inner">
       <h2 id="faq-title">Questions</h2>
       <details>
+        <summary>Who needs which app?</summary>
+        <p>One person in the family, the Librarian, keeps the library in AtticBox Library on their Mac or iPad, with the original files. Family who know the answers use AtticBox Editor to fill things in. Everyone else uses AtticBox Viewer to watch and search. Editor and Viewer are free.</p>
+      </details>
+      <details>
+        <summary>Does everyone need iCloud space?</summary>
+        <p>No. What’s shared is kept in the Librarian’s iCloud, as smaller copies made for phones: about 200 MB for each hour of tape. Family members download a video when they want to watch it, keep as many as the limit they set on their phone, and tap Done to clear one. Their own iCloud storage isn’t used.</p>
+      </details>
+      <details>
+        <summary>Can family change things without me knowing?</summary>
+        <p>Everything they change comes to the Librarian’s Mac and is listed in From Family, with who made it and what it was before. Some things stay with the Librarian: only they can remove photos, people or Events from the library.</p>
+      </details>
+      <details>
+        <summary>What about family without an iPhone or iPad?</summary>
+        <p>Export the family gallery to a USB stick, a drive or a shared folder. It opens in Safari, Chrome or Firefox on a Mac or PC, with no internet connection, and has the tapes with captions, search, people, Events, Timelines and a map. AtticBox fits it to the stick you have.</p>
+      </details>
+      <details>
         <summary>Do I need to digitize my tapes first?</summary>
-        <p>Yes. AtticBox organizes the video files and scans you already have: the folder a digitizing service sends back, files from a library’s memory lab, or recordings from a USB video converter. It reads MP4, MOV and M4V videos, camcorder AVCHD (MTS and M2TS), DVD folders and MPEG files, MiniDV, AVI, MKV and 3GP, and JPEG, HEIC, PNG, TIFF, WebP and camera RAW photos. Videos in older formats get an MP4 copy that plays everywhere, and the originals are left as they are.</p>
+        <p>Yes. AtticBox organizes the video files and scans you already have: the drive a digitizing service sends back, files from a library’s memory lab, or recordings from a USB video converter. It reads MP4, MOV and M4V videos, camcorder AVCHD (MTS and M2TS), DVD folders and MPEG files, MiniDV, AVI, MKV and 3GP, and JPEG, HEIC, PNG, TIFF, WebP and camera RAW photos. Videos in older formats get an MP4 copy that plays everywhere, and the originals are left as they are.</p>
       </details>
       <details>
         <summary>Can it open Windows Media (WMV) videos?</summary>
-        <p>Not at launch. Apple’s video frameworks, which AtticBox is built on, can’t play Windows Media or WebM files. AtticBox lists them on their folder and shows how to convert them to MP4 with HandBrake, a free app. Save each MP4 beside its original and AtticBox adds it on the next scan. If enough families ask for WMV, we’ll consider reading it directly.</p>
-      </details>
-      <details>
-        <summary>Is anything uploaded?</summary>
-        <p>No. Faces and captions are worked out on your Mac. The only online parts are optional map tiles and place search, which receive the area of the map you’re looking at and what you type into place search. You can turn them off in Settings. The first time you make captions in a new language, macOS may download Apple’s speech files for it.</p>
+        <p>Not at launch. Apple’s video frameworks, which AtticBox is built on, can’t play Windows Media or WebM files. AtticBox lists them on their folder and shows how to convert them to MP4 with HandBrake, a free app. Save each MP4 beside its original and AtticBox adds it on the next scan.</p>
       </details>
       <details>
         <summary>Will AtticBox change my original files?</summary>
         <p>Only if you ask it to. Titles, dates, people and places live in AtticBox’s own catalog until you choose Write to Files. Then you see every change first, and AtticBox keeps a verified backup of each original before it touches it.</p>
       </details>
       <details>
-        <summary>What happens to my archive if I stop using AtticBox?</summary>
+        <summary>What happens to our archive if we stop using AtticBox?</summary>
         <p>It keeps working. Everything AtticBox writes uses open formats: metadata inside the photos and videos, captions as SRT and WebVTT, your family tree as GEDCOM, places as GeoJSON and KML, and plain JSON files describing everything else. The exported gallery is a web page that opens from the folder in any browser.</p>
-      </details>
-      <details>
-        <summary>Do my relatives need AtticBox to see it?</summary>
-        <p>No. Export a family gallery to a drive or a shared folder, and anyone can open it in Safari, Chrome or Firefox on a Mac or PC, with no internet connection. They can play the tapes with captions, search what was said, and browse people, Events, timelines and places.</p>
       </details>
       <details>
         <summary>Is AtticBox a genealogy app?</summary>
         <p>It’s a companion to one. AtticBox records families, names, dates and places so it can connect people to their photos and videos, and it exports GEDCOM 7, GEDCOM 5.5.1 and GEDZIP for MacFamilyTree, Reunion, Family Historian, Gramps, Ancestry and others. It doesn’t do research sources, citations or record hints.</p>
       </details>
       <details>
-        <summary>Which Macs does it run on?</summary>
-        <p>Macs with Apple silicon running macOS 26 or later. Captions depend on the languages Apple’s speech recognition supports on your Mac.</p>
+        <summary>Which devices does it run on?</summary>
+        <p>AtticBox Library runs on Macs with Apple silicon and macOS 26 or later, and on iPads with iPadOS 26. AtticBox Editor and AtticBox Viewer run on iPhones and iPads with iOS 26 or iPadOS 26. Captions depend on the languages Apple’s speech recognition supports on the Mac.</p>
       </details>
       <details>
-        <summary>When can I get it?</summary>
-        <p>AtticBox is still in development and will be on the Mac App Store at an introductory price of $60, once. One purchase covers every Mac signed in to your Apple Account, and Family Sharing extends it to up to five family members.</p>
+        <summary>When can we get it?</summary>
+        <p>AtticBox is still in development. All three apps will come to the App Store together, with AtticBox Library at an introductory price of $60, once, and AtticBox Editor and AtticBox Viewer free.</p>
       </details>
     </div>
   </section>
@@ -782,7 +903,8 @@
     <div class="foot">
       <a class="brand" href="#top"><img src="assets/icon-128.png" width="30" height="30" alt=""><span>AtticBox</span></a>
       <nav aria-label="Footer">
-        <a href="#features">Features</a>
+        <a href="#story">The story</a>
+        <a href="#apps">The apps</a>
         <a href="#privacy">Privacy</a>
         <a href="#everything">Everything</a>
         <a href="#pricing">Pricing</a>
@@ -794,7 +916,7 @@
         <button type="button" data-theme="dark" aria-pressed="false">Dark</button>
       </div>
     </div>
-    <p class="foot-note">© 2026 AtticBox. This site has no cookies, analytics or trackers. Mac, macOS, Apple silicon, Spotlight, Quick Look and Mac App Store are trademarks of Apple Inc.</p>
+    <p class="foot-note">© 2026 AtticBox. The Okafor–Lindqvist family is made up, and so are their tapes. This site has no cookies, analytics or trackers. Mac, iPad, iPhone, Apple TV, iCloud, Messages, Spotlight, Quick Look and App Store are trademarks of Apple Inc.</p>
   </div>
 </footer>
 

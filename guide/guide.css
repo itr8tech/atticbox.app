@@ -1,0 +1,59 @@
+/* The guide's pages, over the site's styles.css: one column to read, with the pages listed beside it when there's room. */
+
+.guide-top { color: var(--cream); background: linear-gradient(180deg, var(--hero-1), var(--hero-2)); }
+.guide { display: grid; grid-template-columns: 232px minmax(0, 760px); gap: 64px; padding-block: 40px 72px; align-items: start; }
+.guide-list { position: sticky; top: 24px; font-size: .95rem; }
+.guide-list h2 { font: 650 .78rem/1.4 system-ui, -apple-system, sans-serif; letter-spacing: .02em; color: var(--ink-2); margin: 20px 0 6px; }
+.guide-list h2:first-child { margin-top: 0; }
+.guide-list ul { list-style: none; margin: 0; padding: 0; }
+.guide-list a { display: block; padding: 5px 10px; margin-left: -10px; border-radius: 8px; text-decoration: none; }
+.guide-list a:hover { background: var(--wash); }
+.guide-list a[aria-current] { background: var(--highlight); font-weight: 600; }
+
+.guide-page h1 { font-size: clamp(2rem, 1.4rem + 2.2vw, 2.9rem); }
+.guide-page .where { color: var(--ink-2); font-size: .95rem; margin-bottom: 8px; }
+.guide-page .lead { font-size: 1.15rem; color: var(--ink-2); margin-top: 14px; text-wrap: pretty; }
+.guide-page h2 { font-size: 1.5rem; margin: 40px 0 12px; }
+.guide-page p + p { margin-top: 12px; }
+.guide-page ol, .guide-page ul { margin: 0; padding-left: 1.4em; display: grid; gap: 10px; }
+.guide-page ol + p, .guide-page table + p, .guide-page p + ol, .guide-page ul + p { margin-top: 14px; }
+.guide-page main a, .guide-page a { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.guide-page dt { font-weight: 600; margin-top: 16px; }
+.guide-page dl { margin: 0; }
+.guide-page dd { margin: 4px 0 0; color: var(--ink-2); }
+
+.guide-page figure { margin: 28px 0; }
+.guide-page figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+.guide-page figcaption { margin-top: 10px; font-size: .9rem; color: var(--ink-2); }
+.guide-page figure.phone { max-width: 300px; }
+.guide-page figure.phone img { border-radius: 36px; }
+
+.guide-page .table { overflow-x: auto; margin: 18px 0; }
+.guide-page table { border-collapse: collapse; width: 100%; font-size: .95rem; line-height: 1.45; }
+.guide-page th, .guide-page td { text-align: left; vertical-align: top; padding: 10px 14px 10px 0; border-bottom: 1px solid var(--line); }
+.guide-page th { font-weight: 600; }
+
+.guide-steps { list-style: none; margin: 22px 0 0 !important; padding: 0 !important; counter-reset: step; display: grid; gap: 4px !important; }
+.guide-steps li { counter-increment: step; }
+.guide-steps a { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 4px 12px; padding: 12px 14px; margin-inline: -14px; border-radius: 12px; text-decoration: none !important; }
+.guide-steps a:hover { background: var(--wash); }
+.guide-steps a::before { content: counter(step); font: 600 1.3rem/1.35 var(--serif); color: var(--gold-text); grid-row: span 2; }
+.guide-steps b { font-size: 1.06rem; }
+.guide-steps span { color: var(--ink-2); grid-column: 2; }
+
+.guide-next { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 52px; padding-top: 20px; border-top: 1px solid var(--line); }
+.guide-next a { text-decoration: none; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); font-weight: 600; }
+.guide-next a:hover { border-color: var(--gold); }
+.guide-next a.on { margin-left: auto; }
+.next-ways { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 18px !important; font-weight: 600; }
+
+@media (max-width: 900px) {
+  .guide { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-top: 28px; }
+  .guide-list { position: static; order: 2; border-top: 1px solid var(--line); padding-top: 24px; }
+}
+@media print {
+  .guide-top, .guide-list, .guide-next, footer, .skip { display: none; }
+  .guide { display: block; padding: 0; }
+  .guide-page figure, .guide-page dt, .guide-page li { break-inside: avoid; }
+  .guide-page figure img { box-shadow: none; }
+}

@@ -508,6 +508,13 @@ footer { border-top: 1px solid var(--line); padding-block: 36px 48px; color: var
 .flow p { color: var(--ink-2); font-size: .97rem; }
 .arrow { color: var(--gold); align-self: center; }
 .arrow .icon { width: 30px; height: 30px; }
+.space-keep { margin-top: 64px; text-align: center; }
+.space-keep h3 { max-width: 760px; margin: 0 auto 32px; font-size: clamp(1.6rem, 3vw, 2.1rem); text-wrap: balance; }
+.keep-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; text-align: left; }
+.keep-grid article { border-top: 2px solid var(--gold); padding-top: 18px; }
+.keep-grid h4 { margin: 0 0 8px; font-family: var(--serif); font-weight: 600; font-size: 1.25rem; line-height: 1.2; color: var(--ink); }
+.keep-grid p { color: var(--ink-2); font-size: .97rem; text-wrap: pretty; }
+.keep-usb { max-width: 760px; margin: 36px auto 0; color: var(--ink); text-wrap: balance; }
 .space .fineprint { margin: 28px auto 0; text-align: center; }
 
 /* ---------- The apps ---------- */
@@ -532,6 +539,39 @@ footer { border-top: 1px solid var(--line); padding-block: 36px 48px; color: var
 
 /* ---------- Narrow windows ---------- */
 
+/* Chapter 2's second beat: the service's card, and Theo's questions about it. */
+.offer-row { padding-top: 0; }
+.offer-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; align-items: center; }
+.offer-card { background: var(--print); color: #2A2622; border-radius: 10px; padding: 18px 16px; display: grid; gap: 4px; transform: rotate(-2deg); box-shadow: 0 8px 22px -10px rgba(17, 32, 24, .45); }
+.offer-card small { font-size: 12px; }
+.offer-card b { font-family: var(--serif); font-size: 25px; line-height: 1.15; }
+.offer-ai { display: grid; gap: 2px; margin-top: 14px; padding: 12px; border-radius: 8px; background: #26362B; color: #F4EEDC; }
+.offer-ai em { font-style: normal; font-size: 11px; color: #DBB77B; }
+.offer-ai strong { font-size: 15px; }
+.offer-ai span { font-size: 12px; }
+.offer-notes { list-style: none; margin: 0; padding: 0; display: grid; gap: 11px; font: italic 600 16px/1.3 var(--serif); color: var(--ink); }
+.offer-notes .last { margin-top: 6px; padding-top: 13px; border-top: 1px solid var(--line); color: var(--gold-text); }
+
+/* Chapter 4's second beat: a Sunday on Amara's iPhone. */
+.notices { list-style: none; margin: 14px 0 18px; padding: 0; display: grid; gap: 10px; }
+.notices li { display: flex; gap: 11px; align-items: flex-start; padding: 12px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); font-size: 13px; line-height: 1.35; }
+.notices li > div { flex: 1; min-width: 0; }
+.notices img { flex: none; border-radius: 8px; }
+.notices b { display: flex; justify-content: space-between; gap: 10px; }
+.notices time { flex: none; font-weight: 400; font-size: 11.5px; color: var(--ink-2); }
+
+/* The questions to ask a digitizing service, under Privacy. */
+.ask { margin-top: clamp(48px, 6vw, 72px); }
+.ask-intro { max-width: 760px; margin-top: 10px; color: var(--ink-2); }
+.ask-scroll { margin-top: 24px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow-x: auto; }
+.ask table { width: 100%; border-collapse: collapse; font-size: .97rem; }
+.ask th, .ask td { text-align: left; vertical-align: top; padding: 16px 20px; }
+.ask tbody tr { border-top: 1px solid var(--line); }
+.ask thead th { font-size: .86rem; color: var(--ink-2); }
+.ask tbody th { width: 25%; font-weight: 650; }
+.ask tbody td { width: 37.5%; color: var(--ink-2); }
+.ask td:last-child { background: var(--wash); color: var(--ink); }
+
 @media (max-width: 980px) {
   .window { grid-template-columns: 1fr; }
   .window .sidebar { display: none; }
@@ -549,12 +589,22 @@ footer { border-top: 1px solid var(--line); padding-block: 36px 48px; color: var
   .feature { grid-template-columns: minmax(0, 1fr); }
   .feature.flip .feature-copy { order: 0; }
   .trio { grid-template-columns: 1fr; }
+  .keep-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .flow { grid-template-columns: minmax(0, 1fr); }
   .flow .arrow { justify-self: center; transform: rotate(90deg); }
   .editors-inner, .share-inner { grid-template-columns: minmax(0, 1fr); }
   .price-card { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) {
+  .offer-inner { grid-template-columns: minmax(0, 1fr); }
+  .ask-scroll { background: none; border: 0; border-radius: 0; overflow: visible; }
+  .ask thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .ask table, .ask tbody, .ask tr, .ask th, .ask td { display: block; }
+  .ask tbody th, .ask tbody td { width: auto; padding: 12px 16px; }
+  .ask tbody tr { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 14px; overflow: hidden; }
+  .ask tbody td::before { display: block; font-size: .8rem; font-weight: 650; color: var(--ink-2); }
+  .ask tbody td:nth-child(2)::before { content: "A digitizing service’s cloud"; }
+  .ask tbody td:nth-child(3)::before { content: "AtticBox"; }
   body { font-size: 16px; }
   .topbar nav a:not(.keep) { display: none; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
